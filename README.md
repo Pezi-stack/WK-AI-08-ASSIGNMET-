@@ -20,4 +20,3 @@ cd "c:\Users\naomy\OneDrive - Jebel Ali Manpower Services\Desktop\WEEK 8AI ASSGN
 Manual alternative:
 - Open `LangChain_vs_AutoGen.html` in any browser and choose Print → Save as PDF.
 
-If you want, I can run the conversion here if you grant permission to run PowerShell in the workspace (or tell me which conversion method you prefer and whether Word is installed).
